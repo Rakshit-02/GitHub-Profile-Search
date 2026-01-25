@@ -2,6 +2,11 @@
 
 A web application that allows users to search and view GitHub profiles using the GitHub REST API.
 
+# Live Demo
+
+  https://rakshit-02.github.io/GitHub-Profile-Search
+
+
 ## Features
 - Search GitHub users by username
 - Displays profile details, repositories, followers, and following
